@@ -1,0 +1,24 @@
+{
+    "r.plot.useHttpgd": true,
+    //"r.useRenvLibPath": true,
+    "r.workspaceViewer.showObjectSize": true,
+    "terminal.integrated.defaultProfile.linux": "bash",
+    "terminal.integrated.profiles.linux": {
+        "bash": {
+        "path": "/bin/bash"
+        }
+    },
+    //"r.sessionWatcher": true,
+    //"r.alwaysUseActiveTerminal": false,
+    "r.rterm.linux": "/usr/local/bin/arf",
+    //"r.rterm.option": ["--no-save", "--no-restore"],
+    "r.bracketedPaste": true,
+    "livePreview.defaultPreviewPath": "/docs/index.html",
+    "r.lsp.enabled": true,
+    "r.rpath.linux": "/usr/local/bin/R",
+    "python.terminal.activateEnvInCurrentTerminal": false,
+    "r.libPaths": [
+        "/work/rv/library/4.5/x86_64/noble",
+        "/usr/local/lib/R/library"
+    ]
+}
